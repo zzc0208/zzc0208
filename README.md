@@ -29,7 +29,7 @@
 
 ### 🍀 Toklens AI Garden
 
-![TokLens Garden](https://toklens.ai/api/v1/toklens/garden/public/up-e7364472/card.svg?theme=greenhouse)
+![TokLens Garden](https://toklens.ai/api/v1/toklens/garden/public/up-e7364472/card.png)
 
 ---
 
