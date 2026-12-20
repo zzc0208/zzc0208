@@ -1,63 +1,23 @@
-<div align="center">
-  <h1> Hi there 👋, I'm zzc0208 </h1>
-  <p>A passionate developer from China 🇨🇳</p>
+# zzc0208
 
-  <p>
-    <a href="https://github.com/zzc0208">
-      <img src="https://komarev.com/ghpvc/?username=zzc0208&color=blueviolet&style=flat-square" alt="zzc0208"/>
-    </a>
-    <a href="https://github.com/zzc0208?tab=repositories">
-      <img src="https://img.shields.io/github/stars/zzc0208?style=flat-square&color=yellow" alt="GitHub User's stars"/>
-    </a>
-    <a href="https://github.com/zzc0208?tab=followers">
-      <img src="https://img.shields.io/github/followers/zzc0208?style=flat-square&color=green" alt="GitHub followers"/>
-    </a>
-  </p>
-</div>
+Focusing on deep learning systems, GPU performance benchmarking, and multimodal AI.
 
----
+<!--
+## Publications
 
-### 🛠️ Tech Stack
+- **Paper Title** — Authors. *Venue Year*.
+  [arXiv](https://arxiv.org/abs/XXXX.XXXXX) · [Code](https://github.com/zzc0208/REPO)
+-->
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,py,git,aws,gcp,azure,mongodb,postgresql" />
-  </a>
-</p>
+## Selected Projects
 
----
+- **[torch-performance-test-data](https://github.com/zzc0721/torch-performance-test-data)** — Cross-backend PyTorch GEMM precision and throughput benchmark (FP32 / TF32 / FP16 / BF16 across CUDA, ROCm, and MPS) with a community leaderboard at [perf.svcfusion.com](https://perf.svcfusion.com/).
+- **[NL_image_tagger](https://github.com/zzc0208/NL_image_tagger)** — Batch natural-language image tagging tool powered by local multimodal LLMs (MiniCPM-V, InternVL) with a Gradio UI.
+- **[so-vits-svc-npu](https://github.com/zzc0208/so-vits-svc-npu)** — Huawei Ascend NPU (MindTorch / `torch_npu`) adaptation of `so-vits-svc` for singing voice conversion.
 
-### 🍀 Toklens AI Garden
+## Contact
 
-![TokLens Garden](https://toklens.ai/api/v1/toklens/garden/public/up-e7364472/card.png?theme=glass-glyph)
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/zzc0208">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=zzc0208&show_icons=true&theme=tokyonight&rank_icon=github" alt="zzc0208's GitHub stats" />
-  </a>
-  <a href="https://github.com/zzc0208">
-    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zzc0208&theme=tokyonight" alt="GitHub Streak" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/zzc0208">
-    <img src="https://github-profile-trophy.vercel.app/?username=zzc0208&theme=tokyonight&row=1&column=7" alt="GitHub Trophies" />
-  </a>
-</p>
-
----
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <a href="https://github.com/zzc0208">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=zzc0208&theme=tokyonight" alt="zzc0208's Activity Graph" />
-  </a>
-</p>
-
----
+- GitHub: [@zzc0208](https://github.com/zzc0208)
+<!-- - Academic Email: name@institution.edu -->
+<!-- - Google Scholar: https://scholar.google.com/citations?user=XXXXXXXX -->
+<!-- - ORCID: https://orcid.org/0000-0000-0000-0000 -->
