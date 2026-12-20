@@ -21,15 +21,9 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,py,git,aws,gcp,azure,mongodb,postgresql" />
+    <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,linux,docker,git" />
   </a>
 </p>
-
----
-
-### 🍀 Toklens AI Garden
-
-![TokLens Garden](https://toklens.ai/api/v1/toklens/garden/public/up-e7364472/card.png?theme=glass-glyph)
 
 ---
 
@@ -37,27 +31,9 @@
 
 <p align="center">
   <a href="https://github.com/zzc0208">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=zzc0208&show_icons=true&theme=tokyonight&rank_icon=github" alt="zzc0208's GitHub stats" />
+    <img height="165" align="center" src="https://github-readme-stats.vercel.app/api?username=zzc0208&show_icons=true&theme=tokyonight&rank_icon=github" alt="zzc0208's GitHub stats" />
   </a>
   <a href="https://github.com/zzc0208">
-    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zzc0208&theme=tokyonight" alt="GitHub Streak" />
+    <img height="165" align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zzc0208&theme=tokyonight" alt="GitHub Streak" />
   </a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/zzc0208">
-    <img src="https://github-profile-trophy.vercel.app/?username=zzc0208&theme=tokyonight&row=1&column=7" alt="GitHub Trophies" />
-  </a>
-</p>
-
----
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <a href="https://github.com/zzc0208">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=zzc0208&theme=tokyonight" alt="zzc0208's Activity Graph" />
-  </a>
-</p>
-
----
